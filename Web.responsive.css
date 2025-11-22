@@ -1,0 +1,340 @@
+@media (max-width: 576px){
+    body{
+        margin-top: 100px !important;
+    }
+    img{
+        display: none;
+    }
+    .main_div,.for_divs,.divers,.masterou,.for_display_flex,.for_cake_divs{
+        flex-direction: column !important;
+    }
+    .for_left_burger_text{
+        margin-left: -100px !important;
+        width: 100% !important;
+    }
+    .burger-text{
+        margin-left: 200px !important;
+    }
+    .main_div{
+        margin-left: 205px !important;
+    }
+    .text-burger{
+        margin-left: -100px;
+    }
+    .burger-text{
+        margin-right: 60px !important;
+    }
+    .mainest{
+        margin-top: 700px !important;
+    }
+    .for_divs{
+        margin-left: 100px !important;
+    }
+    .paragraph{
+        width: 70% !important;
+        margin-left: 80px !important;
+    }
+    .blin_text{
+        
+        position: absolute !important;
+        top: 2850px !important;
+        left: 75px !important;
+        
+    }
+    .blin_main{
+        margin-top: 800px !important;
+        
+    }
+    .for_text_blin{
+        margin-left: -100px !important;
+    }
+    .coffe_main{
+        margin-top: -200px !important;
+    }
+    .coffe_main{
+        margin-left:  10px !important;
+    }
+    
+    .for_wine{
+        margin-top: 690px !important;
+    }
+    .for_wine_text{
+        margin-left: 710px !important;
+    }
+    .par_for_wine{
+        position: absolute !important;
+        top: 4520px !important;
+        right: 230px;
+    }
+    .for_pasta{
+        margin-top: 600px !important;
+        margin-left: 205px !important;
+    }
+    .par_for_pasta{
+        position: absolute !important;
+        top: 5650px !important;
+        left: 205px !important;
+    }
+
+    .main_for_cake{
+        margin-top: 600px !important;
+    }
+    
+    .for_cake_divs{
+        margin-left: -15px !important;
+    }
+    .for_p_cake{
+        position: absolute !important;
+        top: 6950px !important;
+        left: 470px !important;
+    }
+    .main_second{
+        margin-top: 100px !important;
+    }
+    .last{
+        margin-top: 600px;
+    }
+    .for_cofff{
+        margin-left: -520px !important;
+        margin-top: 60px !important;
+    }
+}
+
+
+/**-------------------------------------------**/ 
+    
+  @media (max-width: 768px) { 
+    .first .second .third .second_pic,
+    .for_photo_blin,
+    .for_photo_coffe,
+    .for_wine_photo,
+    .for_pasta_pic,
+    .for_cake_picture {
+        display: none !important;
+    }
+
+    .first, .second, .third {
+        width: 90% !important; 
+        margin: 0 auto !important; 
+        text-align: center !important;
+    }
+
+    .burger-text,
+    .under_burger_text,
+    .secondh,
+    .paragraph,
+    .blin_text,
+    .for_text_blin,
+    .for_cof,
+    .par_for_wine,
+    .par_for_pasta,
+    .for_p_cake {
+        text-align: center !important;
+    }
+
+    
+    .main_div,
+    .mainest,
+    .blin_main,
+    .coffe_main,
+    .wine_main,
+    .for_wine,
+    .for_pasta,
+    .main_for_cake {
+        display: flex !important;
+        justify-content: center !important; 
+        align-items: center !important; 
+        width: 100% !important;
+    }
+    .burger,.pizza,.second_pic,.for_burger{
+        display: none;
+    }
+    
+    .for_burger,
+    .for_left_burger_text {
+        margin-left: 0 !important;
+        margin-top: 0 !important;
+        text-align: center !important;
+    }
+
+    .main_second,
+    .second_pic {
+        width: 100% !important;
+        margin-left: 0 !important;
+    }
+
+   
+    .first, .second, .third {
+        margin: 15px auto !important;
+        padding: 20px !important;
+    }
+    .under_burger_text{
+        margin-left: 150px;
+        width: 500px;
+    }
+    .burger-text{
+        margin-left: 170px !important;
+        margin-top: 20px;
+    }
+    .main_div{
+        
+        width: 700px !important;
+        margin-left: 19px;
+    }
+    .first,.second,.third{
+        margin-left: 40px !important;
+        width: 300px !important;
+    }
+    .coffe_main{
+        margin-left: -200px;
+    }
+    .divers{
+        width: 768px;
+    }
+    .masterou{
+        width: 768px;
+        margin-left: -300px;
+    }
+    .for_cake_divs{
+        width: 768px;
+        margin-left: -350px;
+    }
+    .for_wine{
+        margin-left: -50px !important;
+    }
+    .for_divs{
+        width: 700px;
+        margin-left: 10px;
+    }
+    .for_p_cake{
+        margin-left: -230px !important;
+    }
+    .for_text_coffe{
+        margin-left: 200px !important;
+    }
+    h1{
+        margin-left: -70px !important;
+    }
+    .blin_text{
+       position: absolute;
+       top: 1400px;
+       left: 155px;
+    }
+    .secondh{
+        margin-left: 0px !important;
+    }
+    .for_text_blin{
+        margin-left: 530px !important;
+    }
+    
+    #first_{
+        width: 250px !important;
+        margin-left: 65px !important;
+    }
+    .main_for_cake{
+        margin-left: -30px !important;
+    }
+    .for_cof{
+        margin-left: 70px !important;
+    }
+    .divers{
+        margin-left: 30px;
+    }
+    .par_for_wine{
+        margin-left: -300px;
+    }
+    .masterou{
+        margin-left: -320px;
+    }
+    .for_display_flex{
+        width: 768px;
+        margin-left: -120px;
+    }
+    .par_for_pasta{
+        margin-left: 20px !important;
+    }
+    .for_p_cake{
+        margin-left: -300px;
+    }
+    .for_cake_divs{
+        margin-left: -320px;
+    }
+    .last{
+        display: flex;
+    }
+    .left{
+        display: none;
+    }
+}
+  
+/**-------------------------------------------**/
+  @media (max-width: 1024px) {
+    
+        .for_burger{
+            width: 300px !important;
+            height: 400px !important;
+            margin-top: 10%;
+        }
+        .for_left_burger_text{
+            margin-left: 100px;
+            width: 600px;
+        }
+        .mainest{
+            margin-top: 100px;
+        }
+        .second_pic{
+            margin-left: 100px !important;
+        }
+        .pizza{
+            width: 300px;
+        }
+        .blin_main{
+            margin-left: -300px !important;
+        }
+        .blini{
+            margin-left: 50px !important;
+        }
+        .blin_text{
+            margin-left: 170px !important;
+        }
+        .divers{
+            margin-left: -50px !important;
+        }
+        .for_photo_coffe{
+            margin-left: 150px !important;
+        }
+        .masterou{
+            margin-left: -240px !important;
+        }
+        .par_for_wine{
+            margin-left: -250px !important;
+        }
+        .for_wine_photo{
+            margin-left: -200px !important;
+        }
+        .for_pasta_pic{
+            margin-left: 50px !important;
+            margin-top: 50px;
+            
+        }
+        .pasta{
+            width: 300px;
+            height: 400px;
+        }
+        .cake{
+            width: 300px;
+            height: 400px;
+            margin-top: 50px;
+        }
+        .for_cake_divs{
+            margin-left: -270px;
+        }
+        .for_p_cake{
+            margin-left: -280px;
+        }
+        .left{
+            margin-left: -60px !important;
+        }
+  }
+  
+  

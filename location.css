@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+@keyframes colorFade {
+    0% {
+      background-color: #ff5252;
+    }
+    100% {
+      background-color: #007bff;
+    }
+  }
+
+  @keyframes for_button {
+    1ss{
+      background-color: white-space: ;;
+    }
+  }
+
+
+
+#map{
+    width: 100% !important;
+    height: 691px !important;
+  }
+
+  #button {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 12px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    z-index: 9999;
+    font-size: 16px;
+    font-weight: bold;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.5s, color 0.5s, transform 0.3s, box-shadow 0.3s;
+}
+
+#button:hover {
+    background-color: white;
+    color: #007bff;
+    transform: scale(1.05);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}

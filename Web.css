@@ -1,0 +1,498 @@
+body{
+    background-color: black !important;
+    overflow-x: hidden;
+}
+
+html,body{
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    width: 100%;
+}
+
+
+
+@keyframes left_to_right {
+    0% {
+        transform: translateX(-100px);
+        opacity: 0;
+      }
+      100% {
+        transform: translateX(0);
+        opacity: 1;
+      }
+}
+
+@keyframes pizza {
+    0% {
+      transform: translateX(100px);
+      opacity: 0;
+    }
+    100% {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+
+@keyframes for_text {
+    0% {
+      opacity: 0;
+      transform: translateY(20px);  
+      letter-spacing: 5px;         
+    }
+    50% {
+      opacity: 0.5;
+      transform: translateY(10px);  
+      letter-spacing: 3px;          
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+      letter-spacing: normal;       
+    }
+  }
+
+@font-face {
+    font-family: burger;
+    src: url(font_one.ttf);
+}
+
+@font-face {
+    font-family: for_text;
+    src: url(font_two.ttf);
+}
+
+.text-burger{
+    display: flex;
+}
+
+.for_burger{
+    animation: left_to_right 4s ease-in-out forwards infinite;
+    width: 700px;
+    height: 800px;
+    margin-left: 0%;
+    margin-top: -8%;
+    
+}
+
+.for_left_burger_text{
+    margin-top: 1%;
+    text-align: center;
+    margin-left: 5%;
+}
+
+.burger{
+    width: 100%;
+    height: 100%;
+}
+.burger-text{
+    font-family: burger;
+    color: white;
+    
+}
+.for_left_burger_text{
+    width: 45%;
+    height: 600px;
+}
+
+.under_burger_text{
+    font-family: for_text;
+    animation: for_text 1.5s;
+    color: white;
+}
+
+.main_div{
+    display: flex;
+    justify-content: space-around;   
+    font-family: for_text;
+}
+
+#cola{
+    color: white;
+}
+
+.first,.second,.third{
+    background-color: black;
+    color: white;
+    width: 200px;
+    height: 300px;
+    margin: 10px;
+    text-align: center;
+    padding: 10px;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.3), 
+                0 0 30px rgba(255, 255, 255, 0.2), 
+                0 0 50px rgba(255, 255, 255, 0.1); 
+    transition: transform 0.3s ease, box-shadow 0.4s ease;
+}
+
+.first:hover, .second:hover, .third:hover {
+    transform: scale(1.05); 
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.3),
+                0 0 40px rgba(255, 255, 255, 0.2),
+                0 0 60px rgba(255, 255, 255, 0.1); 
+}
+
+li {
+    text-align: left !important;
+}
+
+.first{
+    align-items: center;
+    vertical-align: text-top;
+}
+
+.fries-fr{
+    width: 20px;
+    color: black;
+}
+.meat{
+    width: 20px;
+}
+.mainest{
+    display: flex;
+    text-align: center;
+    width: 100%;
+    height: 700px;
+}
+
+.main_second{
+    width: 650px;
+    height: 500px;
+    background-color: black;
+    margin-top: 3%;
+    
+}
+
+.second_pic{
+    width: 500px;
+    height: 500px;
+    background-color: black;
+    margin-left: 200px;
+}
+.pizza{
+    animation: pizza 5s ease-in-out forwards 1s infinite;
+    width: 100%;
+    height: 100%;
+    background-color: black;
+   
+}
+
+.secondh{
+    font-family: burger;
+    color: white;
+}
+.paragraph{
+    font-family: for_text;
+    color: white;
+}
+.for_divs{
+    display: flex;
+    font-family: for_text;
+}
+.blin_main{
+    display: flex;
+    width: 100%;
+    height: 600px;
+}
+.for_photo_blin{
+
+    width: 500px;
+    height: 100%;
+}
+.for_text_blin{
+    width: 600px;
+    height: 100%;
+    margin-left: 25%;
+    text-align: center;
+
+}
+
+.blini{
+    animation: left_to_right 5s ease-in-out infinite;
+    width: 800px;
+    height: 90%;
+    margin-left: -20%;
+ 
+}
+.blin_text{
+    color: white;
+    font-family: burger;
+}
+
+#first_{
+    margin-top: 80px;
+    margin-left: 200px;
+    text-align: left;
+}
+
+.par_{
+    text-align: left;
+    font-family: for_text;
+}
+
+.coffe_main{
+    display: flex;
+    width: 100%;
+    height: 600px;
+}
+
+.for_text_coffe{
+    display: flex;
+    grid-template-columns: 1fr; 
+    width: 500px;
+    height: 100%;
+    margin-left: 5%;
+    text-align: center;
+}
+
+.for_photo_coffe{
+    animation: pizza 3s ease-in-out infinite;
+    width: 600px;
+    height: 100%;
+    margin-left: 25%;
+    margin-top: -3%;
+  
+}
+.coffe{
+    height: 100%;
+}
+.for_cof{
+    color: white;
+    font-family: burger;
+}
+
+.for_divs_{
+    display: block;
+}
+
+.divers{
+    display: flex;
+}
+
+.for_font_coffe{
+    font-family: for_text;
+}
+
+.for_wine{
+    width: 100%;
+    height: 600px;
+    display: flex;
+}
+
+.for_wine_photo{
+    animation: left_to_right 3s ease-in-out infinite;
+    width: 500px;
+    height: 600px;
+    
+}
+
+.for_wine_text{
+    width: 700px;
+    height: 600px;
+    margin-left: 300px;
+    text-align: center;
+
+}
+
+.masterou{
+   display: flex;
+}
+
+.wine{
+    width: 500px;
+    height: 100%;
+}
+
+.par_for_wine{
+    color: white;
+    font-family: burger;
+}
+
+p,li{
+    font-family: for_text;
+}
+
+.for_pasta{
+    width: 100%;
+    height: 600px;
+    display: flex;
+}
+
+.for_pasta_text{
+    margin-left: 5%;
+    width: 600px;
+    height: 100%;
+    text-align: center;
+}
+
+.for_pasta_pic{
+    animation: pizza 5s ease-in-out infinite;
+    width: 600px;
+    height: 100%;
+    margin-left: 250px;
+    
+}
+
+.pasta{
+    width: 500px;
+    height: 100%;
+}
+
+.pasta_icon_pic{
+    width: 50px;
+}
+
+.par_for_pasta{
+    font-family: burger;
+    color: white;
+    margin-top: 9%;
+}
+.for_display_flex{
+    display: flex;
+}
+
+.main_for_cake{
+    width: 100%;
+    height: 600px;
+    display: flex;
+}
+
+.for_cake_picture{
+    animation: left_to_right 5s ease-in-out infinite;
+    width: 500px;
+    height: 100%; 
+}
+
+
+.cake{
+    width: 600px;
+    height: 100%;
+}
+
+.for_cake_text{
+    width: 600px;
+    height: 100%;
+    display: block;
+    text-align: center;
+    margin-left: 300px;
+    margin-top: 12%;
+}
+
+.for_cake_divs{
+    display: flex;
+}
+
+.for_p_cake{
+    font-family: burger;
+    color: white;
+}
+
+.cake_icon{
+    width: 18px;
+}
+
+.last{
+    
+        width: 100%;
+        max-width: 100vw;
+        min-width: 100%;
+        box-sizing: border-box;
+        height: 400px;
+        background-color: white;
+        display: flex;
+        overflow: hidden;
+    
+}
+
+.right{
+    width: 50%;
+    height: 100%;
+    padding: 30px;
+    flex-direction: column;
+}
+.left{
+    width: 40%;
+    margin-left: 5%;
+    height: 100%;
+}
+
+h4{
+    font-family: for_text;
+}
+
+.for_block_tegs{
+    display: flex;
+    flex-direction: column;
+    margin-left: 40px;
+    width: 350px;
+}
+
+.for_block{
+    display: flex;
+    width: 100px;
+    
+}
+
+.for_block_tegs_{
+    width: 300px !important;
+    margin-left: 20px;
+}
+.black_one{
+    width: 100%;
+    height: 40px;
+    background-color: black;
+}
+
+.burger{
+    font-family: burger;
+    margin-left: 40px;
+    padding: 20px;
+}
+
+.lists{
+    font-size: 20px;
+}
+
+input{
+    font-family: for_text !important;
+    font-size: 30px !important;
+    margin-top: -5px;
+}
+
+.or{
+    font-size: 15px;
+    margin-bottom: -1px;
+}
+.button{
+    display: flex;
+}
+
+.emailis{
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.emailis:hover{
+    background-color: black;
+    color: white;
+}
+
+.contacts{
+    display: flex;
+    margin-left: -25px;
+}
+.instagram,.facebook,.googlemap{
+    width: 35px;
+    margin-left: 25px;
+}
+.facebook_first,.instagram_first{
+    width: 20px;
+}
+
+.button_main{
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    padding: 10px;
+}
